@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dark mode styles */
+.dark {
+  @apply bg-gray-900 text-gray-100;
+}
+
+.dark body {
+  @apply bg-gray-900 text-gray-100;
+}
+
+/* Dark mode for common elements */
+.dark .bg-white {
+  @apply bg-gray-800;
+}
+
+.dark .bg-gray-50 {
+  @apply bg-gray-700;
+}
+
+.dark .text-gray-800 {
+  @apply text-gray-100;
+}
+
+.dark .text-gray-700 {
+  @apply text-gray-300;
+}
+
+.dark .text-gray-600 {
+  @apply text-gray-400;
+}
+
+.dark .text-gray-500 {
+  @apply text-gray-400;
+}
+
+.dark .border-gray-300 {
+  @apply border-gray-600;
+}
+
+.dark .border-gray-200 {
+  @apply border-gray-700;
+}
+
+.dark .shadow-md {
+  @apply shadow-lg;
+}
+
+.dark input,
+.dark select,
+.dark textarea {
+  @apply bg-gray-700 border-gray-600 text-gray-100 placeholder-gray-400;
+}
+
+.dark input:focus,
+.dark select:focus,
+.dark textarea:focus {
+  @apply border-blue-500 ring-blue-500;
+}
+
+.dark .bg-blue-600:hover {
+  @apply bg-blue-700;
+}
+
+.dark .bg-gray-600:hover {
+  @apply bg-gray-700;
+}
+
+.dark table th {
+  @apply bg-gray-700 text-gray-100;
+}
+
+.dark table td {
+  @apply text-gray-100;
+}
+
+.dark table tr:nth-child(even) {
+  @apply bg-gray-800;
+}
+
+.dark table tr:nth-child(odd) {
+  @apply bg-gray-700;
+}
+
+.dark .bg-green-100 {
+  @apply bg-green-800;
+}
+
+.dark .text-green-800 {
+  @apply text-green-200;
+}
+
+.dark .bg-red-100 {
+  @apply bg-red-800;
+}
+
+.dark .text-red-800 {
+  @apply text-red-200;
+}
+
+.dark .bg-yellow-100 {
+  @apply bg-yellow-800;
+}
+
+.dark .text-yellow-800 {
+  @apply text-yellow-200;
+}
+
+/* Smooth transitions for theme changes */
+* {
+  @apply transition-colors duration-300;
+}
+
+/* Fade-in animation */
+.animate-fade-in {
+  animation: fadeIn 1s ease-in forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
